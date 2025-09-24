@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir</title>
+</head>
+<body>
+    <h1>Formulir Isian</h1>
+    <form action="/daftar" method="post">
+        <div>
+            <label for="name">Nama Lengkap</label>
+            <input type="text" placeholder="Nama" id="name" name="name">
+        </div>
+       <div>
+            <label for="email">Email</label>
+            <input type="email" placeholder="Email" id="email" name="email">
+       </div>
+        <div>
+            <label for="Password">Password</label>
+            <input type="password" placeholder="Password" id="password" name="password">
+        </div>
+        <div>
+            <label for="Phone">Phone</label>
+            <input type="Phone" placeholder="Phone" id="Phone" name="Phone">
+        </div>
+        <button type="submit">Kirim</button>
+    </form>
+    <h1>Formulir Isisan</h1>
+    <form action="/daftar" method="post">
+    </form>
+    
+    <hr>
+
+    <h1>Pesanan</h1>
+    <form action="/order">
+        <label for="">Baju</label>
+        <div>
+            <input type="radio" name="baju" id="" value="kemeja" checked><label for="">Kemeja</label>
+            <input type="radio" name="baju" id="" value="kaos"><label for="">Kaos</label>
+        </div>
+        <div>
+            <label for="ukuran">ukuran</label>
+            <select name="ukuran" id="ukuran">
+                <option>--</option>
+                <option value="s">Small</option>
+                <option value="M" selected>Medium</option>
+                <option value="L">Large</option>
+            </select>
+        </div>
+        <div>
+            <label for="term">Sesuai pesanan</label>
+            <input type="checkbox" name="term" id="term">
+        </div>
+        <div>
+            <p>
+            <label for="notes">Catatan</label>
+            <textarea name="notes" id="notes" cols="20" rows="5"></textarea>
+            </p>
+        </div>
+        <button type="submit">Order</button>
+    </form>
+   <hr>
+
+   <h1>Validasi</h1>
+   <form action=">valid">
+    <!-- input teks dengan minimal 3 dan maksimal 5 karakter -->
+    <input type="text" name="input" required minlength="3" maxlength="5">
+    <!-- input angka dengan nilai antara 2 dan 5 -->
+    <input type="number" name="number" id="number" min="2" max="5">
+    <button type="submit">Kirim</button>
+    </form>
+
+
+
+
+
+</body>
+</html>
