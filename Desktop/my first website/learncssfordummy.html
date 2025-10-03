@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors & Classes Playground</title>
+    <style>
+        /* ===== Element Selector ===== */
+        h1 {
+            color: darkblue;
+        }
+
+        /* ===== Class Selector ===== */
+        .hightlight {
+            background-color: yellow;
+            padding: 4px;
+        }
+        /* ===== ID Selector ===== */
+        #unique {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* ===== Grouping Selector ===== */
+        h2, p {
+            color: green;
+        }
+
+        /*  ===== Descendant Selector ===== */
+        .box > span {
+            color: orange;
+        }
+
+        /* ===== Attribute Selector ===== */
+        input [type="text"]{
+            border: 2px solid black;
+            padding: 4px;
+        }
+        /* Extra class for practice */
+        .big {
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Playground</h1>
+
+    <h2>Basic Selectors</h2>
+    <p>This paragraph is styled by the <b>grouping selector</b> (h2,p)</p>
+    <p class="highlight">This paragraph uses a <b>class selector</b> (.highlight).</p>
+    <p id="unique">This one uses an <b>ID selector</b> (#unique).</p>
+    
+    <h2>Descendant vs Child</h2>
+    <div class="box">
+        <p>Inside .box (descendant selector)</p>
+        <span>Direct child of .box (child selector)</span>
+        <div>
+            <span>Nested deeper (not styled by child selector)</span>
+        </div>
+    </div>
+
+    <h2>Multiple Classes</h2>
+    <p class="highlight">I am highlighted AND big!</p>
+
+    <h2>Attribut Selector</h2>
+    <form>
+        <label>Name: <input type="text" placeholder="type here"></label>
+    </form>
+</body>
+</html>

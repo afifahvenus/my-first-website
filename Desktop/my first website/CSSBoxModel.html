@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model Playground</title>
+    <style>
+    body {
+        background: #f0f0f0;
+        font-family: Arial, sans-serif;
+        padding:20px;
+    }
+
+    .outer {
+        background: lightblue; /*Margin demo area*/
+        margin:40px; /* space outside the blue box*/
+    }
+
+    .middle {
+        background: lightgreen; /*border demo area*/
+        border: 5px solid darkgreen; /*border the green box*/
+    }
+
+    .inner {
+        background: peachpuff; /*Padding demo area*/
+        padding: 30px; /*space inside before text*/
+    }
+    
+    .controls {
+        margin-bottom: 20px;
+        background: #fff;
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+    label{
+        display: block;
+        margin: 10px 0;
+    }
+    </style>
+</head>
+<body>
+     <h1>🎨 Box Model Playground</h1>
+     <div class="controls">
+        <label>
+            Margin: <span id="marginValue">40</span>px
+            <input type="range" id="margin" min="0" max="100" value="40">
+        </label>
+        <label>
+            Padding: <span id="paddingValue">30</span>px
+            <input type="range" id="padding" min="0" max="100" value="40">
+        </label>
+        <label>
+            Border:<span id="borderValue">5</span> px
+            <input type="range" id="border" min="0" max="20" value="5">
+        </label>
+     </div>
+    <div class="outer" id="boxOuter">
+        <div class="middle" id="boxMiddle">
+            <div class="inner" id="boxInner">
+                <p>
+                    🧩 This is the <strong>content</strong>.<br>
+                    🔵 Light Blue = Margin<br>
+                    🟢 Green = Border<br>
+                    🟠 Peach = Padding
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const marginSlider = document.getElementById("margin");
+        const paddingSlider = document.getElementById("padding");
+        const borderSlider = document.getElementById("border");
+
+        const marginValue = document.getElementById("marginValue");
+        const paddingValue = document.getElementById("paddingValue");
+        const borderValue = document.getElementById("borderValue");
+
+        const boxOuter = document.getElementById ("boxOuter");
+        const boxMiddle = document.getElementById("boxMiddle");
+        const boxInner = document.getElementById ("boxInner");
+
+        //update margin
+        marginSlider.addEventListener("input", () => {
+            let val = marginSlider.value;
+            marginValue.textContent = val;
+            boxOuter.style.margin = val + "px";
+        });
+        // Update padding
+        paddingSlider.addEventListener("input", () =>{
+            let val = paddingSlider.value;
+            boxInner.style.padding = val + "px";
+        });
+
+        // Update Border
+        borderSlider.addEventListener("input", () => {
+            let val = borderSlider.value;
+            borderValue.textContent =val;
+            boxMiddle.style.borderWidth = val + "px";
+        });
+    </script>
+</body>
+</html>

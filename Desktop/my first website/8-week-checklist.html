@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>8-Week Programming Beginner Checklist</title>
+  <style>
+    :root{--accent:#0b76ef;--muted:#666}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;line-height:1.5;margin:0;padding:20px;background:#f7f8fb;color:#111}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    h1{font-size:1.4rem;margin:0}
+    p.lead{margin:6px 0 18px;color:var(--muted)}
+    .controls{display:flex;gap:8px}
+    button{background:var(--accent);color:#fff;border:0;padding:8px 10px;border-radius:8px;cursor:pointer}
+    button.ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,118,239,.15)}
+    main{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+    section.card{background:#fff;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(20,30,60,.06)}
+    section.card h2{font-size:1rem;margin:0 0 8px}
+    ul{list-style:none;padding:0;margin:0}
+    li{display:flex;align-items:flex-start;gap:10px;padding:6px 0;border-bottom:1px dashed #eee}
+    label{cursor:pointer;user-select:none}
+    input[type=checkbox]{width:18px;height:18px;margin-top:3px}
+    .muted{color:var(--muted);font-size:.9rem}
+    footer{margin-top:18px;color:var(--muted);font-size:.9rem}
+    .progress{height:14px;background:#e9eef7;border-radius:999px;overflow:hidden;margin:8px 0}
+    .progress > span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#2ec4ff);width:0}
+    @media print{
+      body{background:transparent;color:#000}
+      .controls, footer{display:none}
+      main{grid-template-columns:1fr}
+      section.card{box-shadow:none;border:1px solid #ddd}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>✅ Programming Beginner Daily Checklist — 8 Weeks</h1>
+      <p class="lead">A day-by-day checklist based on your 8-week roadmap. Check boxes as you complete each day.</p>
+      <div class="progress" aria-hidden><span id="progressBar"></span></div>
+    </div>
+    <div class="controls">
+      <button id="saveBtn">Save progress</button>
+      <button id="clearBtn" class="ghost">Clear saved</button>
+      <button id="printBtn" class="ghost">Print</button>
+    </div>
+  </header>
+
+  <main id="checklist">
+    <!-- Week 1 -->
+    <section class="card">
+      <h2>📅 Week 1 – HTML Basics</h2>
+      <ul>
+        <li><input type="checkbox" id="day-1"><label for="day-1"> Day 1: Learn HTML structure → headings, paragraphs, images, links.</label></li>
+        <li><input type="checkbox" id="day-2"><label for="day-2"> Day 2: Practice lists, tables, and forms.</label></li>
+        <li><input type="checkbox" id="day-3"><label for="day-3"> Day 3: Build a simple “About Me” page (text + image).</label></li>
+        <li><input type="checkbox" id="day-4"><label for="day-4"> Day 4: Add links to your favorite websites.</label></li>
+        <li><input type="checkbox" id="day-5"><label for="day-5"> Day 5: Review and test everything in your browser.</label></li>
+        <li><input type="checkbox" id="day-6"><label for="day-6"> Day 6: Mini Project → Personal Profile Page (with photo & hobbies).</label></li>
+        <li><input type="checkbox" id="day-7"><label for="day-7"> Day 7: Upload project to GitHub Pages.</label></li>
+      </ul>
+    </section>
+
+    <!-- Week 2 -->
+    <section class="card">
+      <h2>📅 Week 2 – CSS Basics</h2>
+      <ul>
+        <li><input type="checkbox" id="day-8"><label for="day-8"> Day 8: Learn colors, fonts, backgrounds.</label></li>
+        <li><input type="checkbox" id="day-9"><label for="day-9"> Day 9: Practice padding, margin, borders (box model).</label></li>
+        <li><input type="checkbox" id="day-10"><label for="day-10"> Day 10: Learn CSS selectors & classes.</label></li>
+        <li><input type="checkbox" id="day-11"><label for="day-11"> Day 11: Flexbox basics → center things on the page.</label></li>
+        <li><input type="checkbox" id="day-12"><label for="day-12"> Day 12: CSS Grid basics → simple layout.</label></li>
+        <li><input type="checkbox" id="day-13"><label for="day-13"> Day 13: Style your “About Me” page (make it look nice).</label></li>
+        <li><input type="checkbox" id="day-14"><label for="day-14"> Day 14: Mini Project → Personal Website (homepage + 2 subpages).</label></li>
+      </ul>
+    </section>
+
+    <!-- Week 3 -->
+    <section class="card">
+      <h2>📅 Week 3 – JavaScript Basics (Part 1)</h2>
+      <ul>
+        <li><input type="checkbox" id="day-15"><label for="day-15"> Day 15: Learn variables & data types.</label></li>
+        <li><input type="checkbox" id="day-16"><label for="day-16"> Day 16: Learn functions.</label></li>
+        <li><input type="checkbox" id="day-17"><label for="day-17"> Day 17: Learn if/else (decision making).</label></li>
+        <li><input type="checkbox" id="day-18"><label for="day-18"> Day 18: Learn loops (for, while).</label></li>
+        <li><input type="checkbox" id="day-19"><label for="day-19"> Day 19: Practice exercises (calculator logic).</label></li>
+        <li><input type="checkbox" id="day-20"><label for="day-20"> Day 20: Mini Project → Click button → change background color.</label></li>
+        <li><input type="checkbox" id="day-21"><label for="day-21"> Day 21: Upload project to GitHub.</label></li>
+      </ul>
+    </section>
+
+    <!-- Week 4 -->
+    <section class="card">
+      <h2>📅 Week 4 – JavaScript Basics (Part 2)</h2>
+      <ul>
+        <li><input type="checkbox" id="day-22"><label for="day-22"> Day 22: Learn DOM (document.querySelector).</label></li>
+        <li><input type="checkbox" id="day-23"><label for="day-23"> Day 23: Modify text & images with JavaScript.</label></li>
+        <li><input type="checkbox" id="day-24"><label for="day-24"> Day 24: Learn events (onClick, onSubmit).</label></li>
+        <li><input type="checkbox" id="day-25"><label for="day-25"> Day 25: Practice with forms (show alert when submitted).</label></li>
+        <li><input type="checkbox" id="day-26"><label for="day-26"> Day 26: Make a counter app (+ button, - button).</label></li>
+        <li><input type="checkbox" id="day-27"><label for="day-27"> Day 27: Mini Project → Simple Calculator (UI + JS logic).</label></li>
+        <li><input type="checkbox" id="day-28"><label for="day-28"> Day 28: Push to GitHub & share link.</label></li>
+      </ul>
+    </section>
+
+    <!-- Week 5 -->
+    <section class="card">
+      <h2>📅 Week 5 – GitHub & Deployment</h2>
+      <ul>
+        <li><input type="checkbox" id="day-29"><label for="day-29"> Day 29: Install Git & learn `git init`, `git add`, `git commit`.</label></li>
+        <li><input type="checkbox" id="day-30"><label for="day-30"> Day 30: Create GitHub account & push your first project.</label></li>
+        <li><input type="checkbox" id="day-31"><label for="day-31"> Day 31: Learn branches & commits.</label></li>
+        <li><input type="checkbox" id="day-32"><label for="day-32"> Day 32: Upload “About Me” & Calculator project to GitHub.</label></li>
+        <li><input type="checkbox" id="day-33"><label for="day-33"> Day 33: Learn deployment → Netlify or Vercel.</label></li>
+        <li><input type="checkbox" id="day-34"><label for="day-34"> Day 34: Deploy one project online.</label></li>
+        <li><input type="checkbox" id="day-35"><label for="day-35"> Day 35: Create a Portfolio Page (with links to projects).</label></li>
+      </ul>
+    </section>
+
+    <!-- Week 6 -->
+    <section class="card">
+      <h2>📅 Week 6 – React Basics</h2>
+      <ul>
+        <li><input type="checkbox" id="day-36"><label for="day-36"> Day 36: Install Node.js & create React app.</label></li>
+        <li><input type="checkbox" id="day-37"><label for="day-37"> Day 37: Learn components.</label></li>
+        <li><input type="checkbox" id="day-38"><label for="day-38"> Day 38: Learn props (passing data).</label></li>
+        <li><input type="checkbox" id="day-39"><label for="day-39"> Day 39: Learn state (dynamic data).</label></li>
+        <li><input type="checkbox" id="day-40"><label for="day-40"> Day 40: Learn events (onClick in React).</label></li>
+        <li><input type="checkbox" id="day-41"><label for="day-41"> Day 41: Mini Project → To-Do List app.</label></li>
+        <li><input type="checkbox" id="day-42"><label for="day-42"> Day 42: Push project to GitHub & deploy on Vercel.</label></li>
+      </ul>
+    </section>
+
+    <!-- Week 7 -->
+    <section class="card">
+      <h2>📅 Week 7 – Backend (Node.js + Express + MongoDB)</h2>
+      <ul>
+        <li><input type="checkbox" id="day-43"><label for="day-43"> Day 43: Install Node.js, learn `console.log`, modules.</label></li>
+        <li><input type="checkbox" id="day-44"><label for="day-44"> Day 44: Create simple Express server (Hello World).</label></li>
+        <li><input type="checkbox" id="day-45"><label for="day-45"> Day 45: Learn routes → GET & POST.</label></li>
+        <li><input type="checkbox" id="day-46"><label for="day-46"> Day 46: Connect to MongoDB Atlas.</label></li>
+        <li><input type="checkbox" id="day-47"><label for="day-47"> Day 47: Save and fetch data from DB.</label></li>
+        <li><input type="checkbox" id="day-48"><label for="day-48"> Day 48: Mini Project → Notes API (create/read notes).</label></li>
+        <li><input type="checkbox" id="day-49"><label for="day-49"> Day 49: Push backend code to GitHub.</label></li>
+      </ul>
+    </section>
+
+    <!-- Week 8 -->
+    <section class="card">
+      <h2>📅 Week 8 – Full Project + Monetization</h2>
+      <ul>
+        <li><input type="checkbox" id="day-50"><label for="day-50"> Day 50: Plan a full project (Blog platform).</label></li>
+        <li><input type="checkbox" id="day-51"><label for="day-51"> Day 51: Build backend (posts API).</label></li>
+        <li><input type="checkbox" id="day-52"><label for="day-52"> Day 52: Build frontend (React blog UI).</label></li>
+        <li><input type="checkbox" id="day-53"><label for="day-53"> Day 53: Connect frontend + backend.</label></li>
+        <li><input type="checkbox" id="day-54"><label for="day-54"> Day 54: Deploy backend (Render/Railway).</label></li>
+        <li><input type="checkbox" id="day-55"><label for="day-55"> Day 55: Deploy frontend (Netlify/Vercel).</label></li>
+        <li><input type="checkbox" id="day-56"><label for="day-56"> Day 56: Improve portfolio → add Blog & To-Do apps.</label></li>
+        <li><input type="checkbox" id="day-57"><label for="day-57"> Day 57: Research freelancing → create Upwork/Fiverr profile.</label></li>
+      </ul>
+    </section>
+  
+  </main>
+<section id="checklist">
+    <div class="container">
+      <h2>Learning Checklist</h2>
+      <p class="muted">Track when you start and finish each task.</p>
+      <table class="card" style="width:100%; border-collapse: collapse;">
+        <thead>
+          <tr>
+            <th style="padding:.5rem; text-align:left;">Task</th>
+            <th style="padding:.5rem; text-align:left;">Start Date</th>
+            <th style="padding:.5rem; text-align:left;">Finish Date</th>
+            <th style="padding:.5rem; text-align:left;">Done</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Learn HTML structure</td>
+            <td><input type="date" /></td>
+            <td><input type="date" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td>Practice lists, tables, and forms</td>
+            <td><input type="date" /></td>
+            <td><input type="date" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td>Build an About Me page</td>
+            <td><input type="date" /></td>
+            <td><input type="date" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    Tip: Use the "Save progress" button to store your checks in the browser. You can print this page (or save as PDF) using the Print button or your browser's print dialog.
+  </footer>
+
+  <script>
+    const total = 57;
+    const storageKey = 'programming-checklist-v1';
+    const inputs = Array.from(document.querySelectorAll('input[type=checkbox]'));
+    const progressBar = document.getElementById('progressBar');
+
+    // load saved state
+    function load(){
+      try{
+        const raw = localStorage.getItem(storageKey);
+        if(raw){
+          const obj = JSON.parse(raw);
+          inputs.forEach(i=>{ i.checked = !!obj[i.id]; });
+        }
+      }catch(e){console.warn(e)}
+      updateProgress();
+    }
+
+    function save(){
+      const obj = {};
+      inputs.forEach(i=> obj[i.id] = i.checked);
+      localStorage.setItem(storageKey, JSON.stringify(obj));
+      showToast('Progress saved');
+    }
+
+    function clearSaved(){
+      if(confirm('Clear saved progress?')){
+        localStorage.removeItem(storageKey);
+        inputs.forEach(i=> i.checked = false);
+        updateProgress();
+        showToast('Saved progress cleared');
+      }
+    }
+
+    function updateProgress(){
+      const done = inputs.filter(i=>i.checked).length;
+      const pct = Math.round((done/total)*100);
+      progressBar.style.width = pct + '%';
+      progressBar.title = pct + '% completed';
+    }
+
+    function showToast(msg){
+      // simple non-blocking message
+      const el = document.createElement('div');
+      el.textContent = msg;
+      Object.assign(el.style,{position:'fixed',right:'16px',bottom:'16px',background:'#111',color:'#fff',padding:'8px 12px',borderRadius:'8px',opacity:0,transition:'opacity .2s'});
+      document.body.appendChild(el);
+      requestAnimationFrame(()=> el.style.opacity = 1);
+      setTimeout(()=>{ el.style.opacity = 0; setTimeout(()=> el.remove(),250); },1400);
+    }
+
+    // wire events
+    document.getElementById('saveBtn').addEventListener('click', save);
+    document.getElementById('clearBtn').addEventListener('click', clearSaved);
+    document.getElementById('printBtn').addEventListener('click', ()=> window.print());
+    inputs.forEach(i=> i.addEventListener('change', updateProgress));
+
+    // auto-load on open
+    load();
+
+    // autosave every 20 seconds (non-blocking)
+    setInterval(save, 20000);
+  </script>
+</body>
+</html>

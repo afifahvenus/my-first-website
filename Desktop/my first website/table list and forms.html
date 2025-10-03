@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple html practice list, tables and forms</title>
+</head>
+<body>
+    <h1>MY HTML PRACTICE</h1>
+
+    <!-- LIST Example-->
+     <h2>my Favorite Fruits (unordered List)</h2>
+     <ul>
+        <li>Apple</li>
+        <li>Manggo</li>
+        <li>Banana</li>
+     </ul>
+
+     <h2>Steps to Make Tea (ordered List)</h2>
+     <ol>
+        <li>Boil water</li>
+        <li>Add tea leaves</li>
+        <li>Pour into cup</li>
+        <li>Add sugar/milk (optional)</li>
+     </ol>
+
+     <!-- Table Example -->
+      <h2>Simple Table of Students</h2>
+      <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Grade</th>
+        </tr>
+        <tr>
+            <td>Alice</td>
+            <td>12</td>
+            <td>A</td>
+        </tr>
+        <tr>
+            <td>Bob</td>
+            <td>13</td>
+            <td>B</td>
+        </tr>
+        <tr>
+            <td>Charlie</td>
+            <td>11</td>
+            <td>A</td>
+        </tr>
+      </table>  
+    
+    <!-- Form Example -->
+     <h2>Simple Contact Form</h2>
+     <form action="#" method="post">
+        <label for="name">Name:</label><br>
+        <input type="text"id="name"name="name"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="message">Message</label><br>
+        <textarea name="message" id="message" rows="4" cols="30"></textarea><br><br>
+    </form>
+<h1>📝 HTML Practice Challenges</h1>
+<h2>1. Lists</h2>
+<p>👉 Create these lists using &lt;ul&gt; and &lt;ol&gt;:</p>
+<ul>
+    <li>A shopping list with at least 4 item (unordered list)</li>
+    <ul>
+        <li>cooking oil</li>
+        <li>vegetable</li>
+        <li>chicken</li>
+        <li>seasoning</li>
+        </ul>
+    <li>A to do list for the weekend with 5 steps (ordered list)</li>
+    <ol>
+        <li>to learn</li>
+        <li>to practice</li>
+        <li>to be better</li>
+    </ol> 
+    <li>A nested list</li>   
+    <ul>
+        <li>food
+            <ul>
+                <li>Fruits
+                    <ul>
+                        <li>Manggo</li>
+                        <li>Apple</li>
+                        <li>Banana</li>
+                    </ul>
+                </li>
+                <li>vegetable
+                    <ul>
+                        <li>brokoli</li>
+                        <li>carrot</li>
+                        <li>selada</li>
+                    </ul>          
+                </li>
+            </ul>
+        </li>
+        <li>flower
+            <ul>
+                <li>roses
+                    <ul>
+                        <li>pink</li>
+                        <li>red</li>
+                        <li>white</li>
+                    </ul>
+                </li>
+                <li>jasmin
+                    <ul>
+                        <li>telor</li>
+                        <li>tusca</li>
+                        <li>campung</li>
+                    </ul>
+                </li>
+                <li>orchid
+                    <ul>
+                        <li>moon</li>
+                        <li>tiger</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+</ul>
+<h2>2. Tables</h2>
+<p>👉 Create a table that shows 3 favorite movies with the following columns:</p>
+ <table border="1" cellpadding="5" cellspacing="0">
+    <p>✅ Tables (rows &lt;tr&gt;, columns &lt;td&gt;, headers &lt;th&gt;).</p>
+    <tr>
+        <th>Movie Title</th>
+        <th>Release Year</th>
+        <th>Genre</th>
+    </tr>
+    <tr>
+        <td>blue moon</td>
+        <td>2021</td>
+        <td>romance</td>
+    </tr>
+    <tr>
+        <td>once upon a time</td>
+        <td>2021</td>
+        <td>romance</td>
+    </tr>
+ </table>
+<h2>3. Forms</h2>
+<p>👉 Build a simple registration form with:</p>
+<form action="#" method="post">
+    <label for="name">Name</label><br>
+    <input type="text" id="name" name="name"> <br><br>
+
+    <label for="email">Email</label><br>
+    <input type="email" id="email" name="email"><br><br>
+
+    <label for="Password">Password</label><br>
+    <input type="password" id="password" name="password"><br><br>
+    
+    <fieldset>
+        <legend>Gender</legend>
+        <label><input type="radio" name="gender" value="male">Male</label>
+        <label><input type="radio" name="gender" value="Female">Female</label>
+        <label><input type="radio" name="gender" value="Other">Other</label>
+    </fieldset>
+    <br>
+
+    <fieldset>
+        <legend>Hobby</legend>
+        <label><input type="checkbox" name="hobby" value="reading">Reading</label>
+        <label><input type="checkbox" name="hobby" value="Sports">Sports</label>
+        <label><input type="checkbox" name="hobby" id="music">Music</label>
+    </fieldset> <br>
+
+    <label for="Message">Message</label><br>
+    <textarea name="textarea" id="Message" rows="4" cols="30"></textarea><br><br>
+    <input type="submit" value="submit">
+    <br><br>
+</form>
+</body>
+</html>

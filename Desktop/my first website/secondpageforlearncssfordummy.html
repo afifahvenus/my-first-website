@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors & Classes Playground</title>
+</head>
+<body>
+  <!-- CSS inside body -->
+  <style>
+    /* ===== Element Selector ===== */
+    /* 👉 Try changing "darkblue" to "tomato" or "green" */
+    h1 {
+      color: tomato;
+    }
+
+    /* ===== Class Selector ===== */
+    /* 👉 Change the background-color */
+    .highlight {
+      background-color: red;
+      padding: 4px;
+    }
+
+    /* ===== ID Selector ===== */
+    /* 👉 Try making the text bigger (font-size: 24px;) */
+    #unique {
+      color: red;
+      font-size: 24px;
+    }
+
+    /* ===== Universal Selector ===== */
+    /* 👉 Change the font-family (try: "Courier New") */
+    * {
+      font-family: 'Courier New';
+    }
+
+    /* ===== Grouping Selector ===== */
+    /* 👉 Change the text color (affects h2 and p together) */
+    h2, p {
+      color: greenyellow;
+    }
+
+    /* ===== Descendant Selector ===== */
+    /* 👉 Try changing purple to blue */
+    .box p {
+      color: blue;
+    }
+
+    /* ===== Child Selector ===== */
+    /* 👉 Only direct children <span> will be styled */
+    .box > span {
+      color: orange;
+    }
+
+    /* ===== Attribute Selector ===== */
+    /* 👉 Try adding background-color: lightgray; */
+    input[type="text"] {
+      border: 2px solid black;
+      padding: 4px;
+    }
+
+    /* Extra class for practice */
+    /* 👉 Add more rules here (ex: text-transform: uppercase;) */
+    .big {
+      font-size: 20px;
+    }
+
+    /* ====== CHALLENGES ====== */
+    /* 👉 Write your CSS solutions here! */
+  </style>
+
+  <h1>CSS Playground</h1>
+
+  <h2>Basic Selectors</h2>
+  <p>This paragraph is styled by the <b>grouping selector</b> (h2, p).</p>
+
+  <!-- 👉 Try removing "highlight" class and see what happens -->
+  <p class="highlight">This paragraph uses a <b>class selector</b> (.highlight).</p>
+
+  <!-- 👉 Try changing the ID to "unique2" (CSS won't match anymore) -->
+  <p id="unique">This one uses an <b>ID selector</b> (#unique).</p>
+
+  <h2>Descendant vs Child</h2>
+  <div class="box">
+    <p>Inside .box (descendant selector)</p>
+    <span>Direct child of .box (child selector)</span>
+    <div>
+      <span>Nested deeper (not styled by child selector)</span>
+    </div>
+  </div>
+
+  <h2>Multiple Classes</h2>
+  <!-- 👉 Try removing "big" or "highlight" and compare -->
+  <p class="highlight big">I am highlighted AND big!</p>
+
+  <h2>Attribute Selector</h2>
+  <!-- 👉 Try changing type="text" to type="password" -->
+  <form>
+    <label>Name: <input type="text" placeholder="Type here"></label>
+  </form>
+
+  <!-- ==================== -->
+  <!-- CHALLENGE SECTION 🚀 -->
+  <!-- ==================== -->
+
+  <h2>Practice Challenges</h2>
+  <div class="challenge-box">
+    <p>👉 Challenge 1: Make THIS paragraph blue, but only inside .challenge-box</p>
+  </div>
+
+  <p>👉 Challenge 2: Make THIS paragraph italic, but do NOT affect the one above</p>
+
+  <p class="special">👉 Challenge 3: Style ONLY this paragraph (try using a class selector)</p>
+
+  <form>
+    <label>Email: <input type="email" placeholder="Enter your email"></label>
+    <p>👉 Challenge 4: Add a border color ONLY to the email input</p>
+  </form>
+
+</body>
+</html>

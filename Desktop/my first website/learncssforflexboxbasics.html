@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Playground</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .section {
+            border: 2px solid #ddd;
+            margin: 20px;
+            padding: 20px;
+            height: 200px;
+            display: flex;
+            background: #fff;
+        }
+
+        .box {
+            width: 60px;
+            height: 60px;
+            background: lightseagreen;
+            color: white;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 5px;
+            border-radius: 8px;
+        }
+
+        /* just different color for variety */
+        .box:nth-child(2) {background: tomato;}
+        .box:nth-child(3) {background: goldenrod;}
+    </style>
+</head>
+<body> 
+    <h1 style="text-align:center;">🌟 Flexbox Playground 🌟</h1>
+
+    <h2>1. Center Everything</h2>
+    <div class="section" style="justify-content:center; align-items: center;">
+        <div class="box">A</div>
+        <div class="box">B</div>
+        <div class="box">C</div>
+    </div>
+
+    <h2>2. Space Between</h2>
+    <div class="section" style="justify-content:space-between; align-items: center;">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+    <h2>3. Space Around</h2>
+    <div class="section" style="justify-content: space-around; align-items: center;">
+        <div class="box">X</div>
+        <div class="box">Y</div>
+        <div class="box">Z</div>
+    </div>
+
+    <h2>4. Space Evenly</h2>
+    <div class="section" style="justify-content:space-evenly">
+        <div class="box">7</div>
+        <div class="box">8</div>
+        <div class="box">9</div>
+    </div>
+    
+    <h2>5. Column Direction</h2>
+    <div class="section" style="flex-direction:column; justify-content:center; align-items:center;">
+        <div class="box">Top</div>
+        <div class="box">Mid</div>
+        <div class="box">Bottom</div>
+    </div>
+
+    <h2>6. Flex Wrap</h2>
+    <div class="section" style="flex-wrap:wrap; justify-content: center; align-items: center;">
+        <div class="box">1</div><div class="box">2</div><div class="box">3</div>
+        <div class="box">4</div><div class="box">5</div><div class="box">6</div>
+        <div class="box">7</div><div class="box">8</div><div class="box">9</div>
+    </div>
+</body>
+</html>
